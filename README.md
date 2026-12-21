@@ -230,6 +230,11 @@ The Admin UI is available at `http://127.0.0.1:8081` by default. Local data is s
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (BenAhrdt) Update the development test framework dependency `@iobroker/testing` to version 6.3.3.
+- (BenAhrdt) Update the Node.js 22 TypeScript configuration base `@tsconfig/node22` to version 22.0.7.
+
 ### 0.1.16 (2026-10-12)
 
 - (BenAhrdt) Wrap JSON states containing arrays in a leading object for Home Assistant compatibility, while continuing to read legacy array values during migration.
