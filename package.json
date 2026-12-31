@@ -49,7 +49,7 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "luxon": "^3.7.2",
     "undici": "^8.11.2",
     "zod": "^4.6.7"
